@@ -1,0 +1,1 @@
+{"name":"cathena-node-example","private":true,"scripts":{"start":"node server.js"}}
